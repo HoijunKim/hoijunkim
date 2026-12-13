@@ -16,7 +16,7 @@
 <line x1="618.0" y1="64" x2="618.0" y2="142" stroke="#30363d"/>
 <text x="638.0" y="78">Pull requests</text>
 <text x="638.0" y="112" class="value">35</text>
-<polyline points="24.0,142.0 37.6,142.0 51.3,142.0 64.9,142.0 78.5,141.9 92.2,134.2 105.8,128.1 119.5,122.0 133.1,135.3 146.7,141.5 160.4,140.5 174.0,134.9" fill="none" stroke="#9198a1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="24.0,142.0 37.6,142.0 51.3,142.0 64.9,142.0 78.5,141.8 92.2,134.2 105.8,128.2 119.5,122.0 133.1,135.4 146.7,141.5 160.4,140.5 174.0,134.9" fill="none" stroke="#9198a1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="174.0" cy="134.9" r="5" fill="#3987e5" stroke="#161b22" stroke-width="2"/>
 <line x1="24" y1="166" x2="816" y2="166" stroke="#30363d"/>
 <text x="24" y="196" class="head">Languages in public repos</text>
