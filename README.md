@@ -50,11 +50,11 @@ Captures a screen region page by page, then exports images or a PDF.</p>
 ## Writing
 
 <!-- writing:start -->
-- `2026-01-30` [Shallow stacks use the whole bound](https://hoijunkim.github.io/blog/en/shallow-stacks-use-it-all/)
-- `2026-01-24` [Stacking layers added nothing](https://hoijunkim.github.io/blog/en/stacking-layers-added-nothing/)
-- `2026-01-18` [Where it starts failing](https://hoijunkim.github.io/blog/en/where-it-starts-failing/)
-- `2026-01-12` [Changing the task inverted the order](https://hoijunkim.github.io/blog/en/changing-the-task-inverted-it/)
-- `2026-01-06` [Comparing by steps favoured the transformer](https://hoijunkim.github.io/blog/en/steps-favoured-the-transformer/)
+- `2026-08-04` [Changing the task inverted the order](https://hoijunkim.github.io/blog/en/changing-the-task-inverted-it/)
+- `2026-08-04` [Shallow stacks use the whole bound](https://hoijunkim.github.io/blog/en/shallow-stacks-use-it-all/)
+- `2026-08-04` [Stacking layers added nothing](https://hoijunkim.github.io/blog/en/stacking-layers-added-nothing/)
+- `2026-08-04` [Where it starts failing](https://hoijunkim.github.io/blog/en/where-it-starts-failing/)
+- `2026-08-03` [The one with a gate removed won](https://hoijunkim.github.io/blog/en/gate-removed-won/)
 <!-- writing:end -->
 
 [All posts](https://hoijunkim.github.io/blog/)
